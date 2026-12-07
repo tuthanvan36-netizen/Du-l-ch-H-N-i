@@ -1,0 +1,6 @@
+{
+  "name": "Hà Nội Ký — Di Sản, Ẩm Thực & Bản Đồ Văn Hóa",
+  "description": "Trang web du lịch Hà Nội tích hợp bản đồ số minh họa, hướng dẫn di chuyển, ẩm thực đặc sắc, hỗ trợ đa ngôn ngữ và trò chơi khám phá văn hóa cùng hướng dẫn viên Hà My.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
